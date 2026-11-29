@@ -5,6 +5,7 @@ import Features from "./components/Features";
 import Communication from "./components/Communication";
 import Security from "./components/Security";
 import Impact from "./components/Impact";
+import Questions from "./components/Questions";
 import Footer from "./components/Footer";
 
 export default function App() {
@@ -18,6 +19,7 @@ export default function App() {
         <Communication />
         <Security />
         <Impact />
+        <Questions />
       </main>
       <Footer />
     </div>
