@@ -1,5 +1,5 @@
 {
   "name": "TUFIX Landing Page",
-  "description": "A high-end, compact, and modern landing page for the TUFIX home services app, featuring interactive 3D elements and a sleek Bento Grid layout.",
+  "description": "Landing page for TUFIX, connecting homes in Bolivia with verified professionals through the live web app at https://tufix.vercel.app.",
   "requestFramePermissions": []
 }

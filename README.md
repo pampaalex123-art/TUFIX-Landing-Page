@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# TUFIX Landing Page
 
-# Run and deploy your AI Studio app
+Marketing site for [TUFIX](https://tufix.vercel.app), the home-services marketplace for Bolivia. The landing page is published at [https://tufix.netlify.app](https://tufix.netlify.app).
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/18b178eb-d22e-4406-a3df-bc61ee98dcc6
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. Start the dev server:
    `npm run dev`
+3. Open `http://localhost:3000`
+
+The page defaults to Spanish. Use the ES/EN toggle in the header to switch language.
+
+## Checks
+
+- `npm run lint` — TypeScript (`tsc --noEmit`)
+- `npm run build` — production build to `dist/`
+
+Questions submitted on the site post to the Netlify Form named `questions`. Keep the hidden form in `index.html` so Netlify can detect that form.

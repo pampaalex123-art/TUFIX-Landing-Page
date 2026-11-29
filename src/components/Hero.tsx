@@ -1,6 +1,8 @@
 import { motion } from 'motion/react';
-import { Smartphone } from 'lucide-react';
+import { ArrowRight, Globe } from 'lucide-react';
 import { useLanguage } from '../LanguageContext';
+
+const APP_URL = 'https://tufix.vercel.app';
 
 export default function Hero() {
   const { t } = useLanguage();
@@ -21,7 +23,7 @@ export default function Hero() {
           className="text-center max-w-4xl mx-auto"
         >
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 text-[10px] font-bold tracking-widest mb-8">
-            <Smartphone className="w-3.5 h-3.5 text-tufix-purple" />
+            <Globe className="w-3.5 h-3.5 text-tufix-purple" />
             {t.hero.available}
           </div>
           
@@ -36,21 +38,12 @@ export default function Hero() {
           </p>
 
           <div className="flex flex-wrap justify-center gap-6">
-            <a href="https://github.com/pampaalex123-art/TUFIX/archive/refs/heads/main.zip" className="transition-transform hover:scale-105">
-              <img 
-                src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" 
-                className="h-16 w-auto" 
-                alt="Download on the App Store" 
-                referrerPolicy="no-referrer" 
-              />
-            </a>
-            <a href="https://github.com/pampaalex123-art/TUFIX/archive/refs/heads/main.zip" className="transition-transform hover:scale-105">
-              <img 
-                src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" 
-                className="h-16 w-auto" 
-                alt="Get it on Google Play" 
-                referrerPolicy="no-referrer" 
-              />
+            <a
+              href={APP_URL}
+              className="inline-flex items-center gap-3 rounded-2xl bg-slate-900 px-8 py-4 text-base font-bold text-white shadow-xl shadow-slate-900/15 transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-tufix-purple/30"
+            >
+              {t.hero.cta}
+              <ArrowRight className="h-5 w-5" />
             </a>
           </div>
         </motion.div>
@@ -58,4 +51,3 @@ export default function Hero() {
     </section>
   );
 }
-

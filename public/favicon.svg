@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="TUFIX">
+  <defs>
+    <linearGradient id="tufix" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="0.25" stop-color="#f59e0b"/>
+      <stop offset="0.6" stop-color="#ec4899"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#tufix)"/>
+  <path fill="#fff" d="M6.8 9h8.2v2.15h-3.05V23h-2.15V11.15H6.8V9zm9.15 0H24v2.15h-5.85v3.15H23.2v2.05h-5.05V23h-2.2V9z"/>
+</svg>

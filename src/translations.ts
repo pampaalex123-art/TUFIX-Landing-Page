@@ -1,16 +1,18 @@
 export const translations = {
   en: {
+    documentTitle: "TUFIX — Reliable home services in Bolivia",
     nav: {
       howItWorks: "How it Works",
       services: "Services",
       security: "Security",
-      downloadApp: "Download App",
+      openApp: "Open TUFIX",
     },
     hero: {
-      available: "AVAILABLE ON IOS & ANDROID",
-      title: "The perfect {highlight} in your pocket.",
-      subtitle: "TUFIX is the next-generation mobile marketplace. Browse, book, and pay verified professionals with total security.",
-      highlight: "Professional",
+      available: "NOW LIVE IN BOLIVIA",
+      title: "Reliable {highlight} for your home.",
+      subtitle: "TUFIX connects homes in Bolivia with verified professionals. Browse, book, and pay with total security on the web app.",
+      highlight: "services",
+      cta: "Get started",
     },
     experience: {
       tag: "INTELLIGENT SEARCH",
@@ -82,7 +84,7 @@ export const translations = {
     security: {
       tag: "FINANCIAL TRUST",
       title: "Your money is safe until the job is {highlight}",
-      subtitle: "The TUFIX mobile experience is built around the \"Secure Loop.\" We hold payments in a professional escrow account, giving you 100% control over the payout.",
+      subtitle: "TUFIX is built around the \"Secure Loop.\" We hold payments in a professional escrow account, giving you 100% control over the payout.",
       highlight: "done right.",
       escrowCore: "Escrow Core",
       escrowCoreDesc: "Payments held securely until you click 'Confirm & Release'.",
@@ -101,8 +103,9 @@ export const translations = {
     },
     impact: {
       title: "Ready to transform how you {highlight}",
-      subtitle: "Download the TUFIX app today and join a community where quality of work is the only currency that matters.",
+      subtitle: "Open the TUFIX web app and join a community where quality of work is the only currency that matters.",
       highlight: "hire?",
+      cta: "Get started",
     },
     questions: {
       tag: "ASK A QUESTION",
@@ -119,7 +122,7 @@ export const translations = {
       emailLabel: "Email",
       emailPlaceholder: "you@example.com",
       phoneLabel: "Phone number",
-      phonePlaceholder: "+1 (555) 000-0000",
+      phonePlaceholder: "+591 700 00000",
       questionLabel: "Question",
       questionPlaceholder: "What would you like to know?",
       requiredNote: "All fields are required.",
@@ -140,27 +143,26 @@ export const translations = {
       },
     },
     footer: {
-      privacyPolicy: "Privacy Policy",
-      termsOfService: "Terms of Service",
-      cookiePolicy: "Cookie Policy",
       contactUs: "Contact Us",
       copyright: "© 2026 TUFIX TECHNOLOGIES INC.",
-      madeWithLove: "MADE WITH LOVE IN SF",
+      madeWithLove: "MADE FOR BOLIVIA",
       allRightsReserved: "ALL RIGHTS RESERVED",
     },
   },
   es: {
+    documentTitle: "TUFIX — Servicios confiables para tu hogar en Bolivia",
     nav: {
       howItWorks: "Cómo Funciona",
       services: "Servicios",
       security: "Seguridad",
-      downloadApp: "Descargar App",
+      openApp: "Ir a TUFIX",
     },
     hero: {
-      available: "DISPONIBLE EN IOS Y ANDROID",
-      title: "El {highlight} perfecto en tu bolsillo.",
-      subtitle: "TUFIX es el mercado móvil de próxima generación. Busca, reserva y paga a profesionales verificados con total seguridad.",
-      highlight: "profesional",
+      available: "YA DISPONIBLE EN BOLIVIA",
+      title: "Servicios {highlight} para tu hogar.",
+      subtitle: "TUFIX conecta hogares en Bolivia con profesionales verificados. Busca, reserva y paga con total seguridad desde la app web.",
+      highlight: "confiables",
+      cta: "Empieza ahora",
     },
     experience: {
       tag: "BÚSQUEDA INTELIGENTE",
@@ -232,7 +234,7 @@ export const translations = {
     security: {
       tag: "CONFIANZA FINANCIERA",
       title: "Tu dinero está seguro hasta que el trabajo esté {highlight}",
-      subtitle: "La experiencia móvil de TUFIX se basa en el \"Bucle Seguro\". Retenemos los pagos en una cuenta de depósito profesional, dándote el 100% del control sobre el pago.",
+      subtitle: "TUFIX se basa en el \"Bucle Seguro\". Retenemos los pagos en una cuenta de depósito profesional, dándote el 100% del control sobre el pago.",
       highlight: "bien hecho.",
       escrowCore: "Depósito Seguro",
       escrowCoreDesc: "Pagos retenidos de forma segura hasta que hagas clic en 'Confirmar y Liberar'.",
@@ -251,8 +253,9 @@ export const translations = {
     },
     impact: {
       title: "¿Listo para transformar cómo {highlight}",
-      subtitle: "Descarga la app de TUFIX hoy y únete a una comunidad donde la calidad del trabajo es la única moneda que importa.",
+      subtitle: "Abre la app web de TUFIX y únete a una comunidad donde la calidad del trabajo es la única moneda que importa.",
       highlight: "contratas?",
+      cta: "Empieza ahora",
     },
     questions: {
       tag: "HAZ UNA PREGUNTA",
@@ -269,7 +272,7 @@ export const translations = {
       emailLabel: "Correo electrónico",
       emailPlaceholder: "tu@ejemplo.com",
       phoneLabel: "Número de teléfono",
-      phonePlaceholder: "+34 600 000 000",
+      phonePlaceholder: "+591 700 00000",
       questionLabel: "Pregunta",
       questionPlaceholder: "¿Qué te gustaría saber?",
       requiredNote: "Todos los campos son obligatorios.",
@@ -290,12 +293,9 @@ export const translations = {
       },
     },
     footer: {
-      privacyPolicy: "Política de Privacidad",
-      termsOfService: "Términos de Servicio",
-      cookiePolicy: "Política de Cookies",
       contactUs: "Contáctanos",
       copyright: "© 2026 TUFIX TECHNOLOGIES INC.",
-      madeWithLove: "HECHO CON AMOR EN SF",
+      madeWithLove: "HECHO PARA BOLIVIA",
       allRightsReserved: "TODOS LOS DERECHOS RESERVADOS",
     },
   },

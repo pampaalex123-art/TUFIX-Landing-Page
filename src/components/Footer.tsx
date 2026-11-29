@@ -1,4 +1,3 @@
-import { Twitter, Instagram, Linkedin, Github } from "lucide-react";
 import { useLanguage } from "../LanguageContext";
 
 export default function Footer() {
@@ -16,18 +15,8 @@ export default function Footer() {
           </div>
           
           <nav className="flex flex-wrap justify-center gap-8 text-sm font-medium text-slate-400">
-            <a href="#" className="hover:text-white transition-colors">{t.footer.privacyPolicy}</a>
-            <a href="#" className="hover:text-white transition-colors">{t.footer.termsOfService}</a>
-            <a href="#" className="hover:text-white transition-colors">{t.footer.cookiePolicy}</a>
-            <a href="#" className="hover:text-white transition-colors">{t.footer.contactUs}</a>
+            <a href="#questions" className="hover:text-white transition-colors">{t.footer.contactUs}</a>
           </nav>
-
-          <div className="flex gap-6">
-            <a href="#" className="text-slate-400 hover:text-white transition-colors"><Twitter className="w-5 h-5" /></a>
-            <a href="#" className="text-slate-400 hover:text-white transition-colors"><Instagram className="w-5 h-5" /></a>
-            <a href="#" className="text-slate-400 hover:text-white transition-colors"><Linkedin className="w-5 h-5" /></a>
-            <a href="#" className="text-slate-400 hover:text-white transition-colors"><Github className="w-5 h-5" /></a>
-          </div>
         </div>
         
         <div className="pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-xs text-slate-500 font-medium tracking-wider uppercase">
@@ -42,4 +31,3 @@ export default function Footer() {
     </footer>
   );
 }
-

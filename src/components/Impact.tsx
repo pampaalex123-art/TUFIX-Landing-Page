@@ -1,6 +1,8 @@
 import { motion } from "motion/react";
-import { Smartphone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useLanguage } from "../LanguageContext";
+
+const APP_URL = "https://tufix.vercel.app";
 
 export default function Impact() {
   const { t } = useLanguage();
@@ -24,21 +26,12 @@ export default function Impact() {
           </p>
 
           <div className="flex flex-wrap justify-center gap-6">
-            <a href="https://github.com/pampaalex123-art/TUFIX/archive/refs/heads/main.zip" className="transition-transform hover:scale-105">
-              <img 
-                src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" 
-                className="h-16 w-auto" 
-                alt="Download on the App Store" 
-                referrerPolicy="no-referrer" 
-              />
-            </a>
-            <a href="https://github.com/pampaalex123-art/TUFIX/archive/refs/heads/main.zip" className="transition-transform hover:scale-105">
-              <img 
-                src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" 
-                className="h-16 w-auto" 
-                alt="Get it on Google Play" 
-                referrerPolicy="no-referrer" 
-              />
+            <a
+              href={APP_URL}
+              className="inline-flex items-center gap-3 rounded-2xl bg-slate-900 px-8 py-4 text-base font-bold text-white shadow-xl shadow-slate-900/15 transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-tufix-purple/30"
+            >
+              {t.impact.cta}
+              <ArrowRight className="h-5 w-5" />
             </a>
           </div>
         </motion.div>
@@ -47,11 +40,10 @@ export default function Impact() {
         <div className="mt-24 relative max-w-4xl mx-auto">
           <div className="tufix-gradient w-full h-1 rounded-full opacity-20" />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white px-6">
-            <Smartphone className="w-8 h-8 text-slate-200" />
+            <span className="font-display font-bold text-sm tracking-tight text-slate-300">TUFIX</span>
           </div>
         </div>
       </div>
     </section>
   );
 }
-
